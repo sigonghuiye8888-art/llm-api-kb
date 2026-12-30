@@ -30,8 +30,8 @@ python3 -m http.server 8000
 
 ## 在线访问与部署
 
-- 云开发静态托管（大陆可直接打开）：https://cloudbase-ai-d8gwa0lm2dac90b7f-1563957628.tcloudbaseapp.com/llm-api/
-- GitHub Pages（仓库 Settings → Pages 开启 main 根目录后生效）：https://sigonghuiye8888-art.github.io/llm-api-kb/
+- 主入口 · 腾讯云开发静态托管（大陆可直接打开）：https://cloudbase-ai-d8gwa0lm2dac90b7f-1563957628.tcloudbaseapp.com/llm-api/
+- 备用入口 · GitHub Pages：https://sigonghuiye8888-art.github.io/llm-api-kb/
 - 开源仓库：https://github.com/sigonghuiye8888-art/llm-api-kb
 
 部署方式：把本目录内容推到仓库 `main` 分支根目录；GitHub Pages 在 Settings → Pages 选 `Deploy from a branch`、分支 `main`、目录 `/ (root)`；云开发静态托管上传本目录文件覆盖即可。

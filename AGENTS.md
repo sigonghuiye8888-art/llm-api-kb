@@ -86,8 +86,8 @@ Chat Template——同一组 `{role, content}` message 列表，为什么经过�
   可离线运行；GitHub 发布版为 `index.html` + `assets/avatar.gif`
   （头像外置），仓库根目录即站点根目录。
 - 公网部署地址（双保险）：
-  - 腾讯云开发静态网站托管：https://cloudbase-ai-d8gwa0lm2dac90b7f-1563957628.tcloudbaseapp.com/llm-api/
-  - GitHub Pages（仓库 Settings → Pages 开启 main 根目录后生效）：https://sigonghuiye8888-art.github.io/llm-api-kb/
+  - 主入口 · 腾讯云开发静态网站托管：https://cloudbase-ai-d8gwa0lm2dac90b7f-1563957628.tcloudbaseapp.com/llm-api/
+  - 备用入口 · GitHub Pages：https://sigonghuiye8888-art.github.io/llm-api-kb/
   - 开源仓库：https://github.com/sigonghuiye8888-art/llm-api-kb
 - 配套交付：`AGENTS.md`（本文件）、`PROMPT_LOG.md`
   （Prompt 迭代日志，≥2 轮迭代）。
